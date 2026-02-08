@@ -1,0 +1,12 @@
+
+body{font-family:system-ui;background:#0b1220;color:#e5e7eb;}
+.sidebar{width:260px;min-height:100vh;background:linear-gradient(180deg,#111827,#b91c1c);position:fixed;left:0;top:0;padding:18px;}
+.sidebar a{display:block;color:white;text-decoration:none;padding:12px 14px;border-radius:12px;margin-bottom:8px;font-weight:700;}
+.sidebar a:hover{background:rgba(255,255,255,0.12);}
+.content{margin-left:280px;padding:22px;}
+.card-glass{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.08);border-radius:18px;backdrop-filter:blur(10px);}
+.btn{border-radius:12px;font-weight:700;}
+.table{color:white;}
+.table td,.table th{border-color:rgba(255,255,255,0.15)!important;}
+.form-control,.form-select{border-radius:12px;}
+.badge{border-radius:10px;padding:8px 12px;}
